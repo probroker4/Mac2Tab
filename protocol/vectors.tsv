@@ -1,0 +1,15 @@
+hello_2560x1600	0100000012000100000a0000000640000001400000ea60	HELLO version=1 width=2560 height=1600 dpi=320 refreshMilliHz=60000
+hello_1920x1200_120hz	0100000012000100000780000004b0000000f00001d4c0	HELLO version=1 width=1920 height=1200 dpi=240 refreshMilliHz=120000
+config_sps_pps	020000001500000a0000000640000000016742000000000168ce	CONFIG width=2560 height=1600 data=000000016742000000000168ce
+config_empty	02000000080000050000000320	CONFIG width=1280 height=800 data=
+frame_key	030000001000000000000f42400100000001658884	FRAME ptsMicros=1000000 keyframe=true data=00000001658884
+frame_delta	030000000f00000000000f835a0000000001419a	FRAME ptsMicros=1016666 keyframe=false data=00000001419a
+frame_empty_maxpts	0300000009ffffffffffffffff00	FRAME ptsMicros=18446744073709551615 keyframe=false data=
+touch_down_one	040000000b0000001388010080004000	TOUCH action=down timeMillis=5000 pointers=[0:32768,16384]
+touch_move_two	04000000100100001398020003e807d001ffff0000	TOUCH action=move timeMillis=5016 pointers=[0:1000,2000 1:65535,0]
+touch_up_none	040000000602000013ec00	TOUCH action=up timeMillis=5100 pointers=[]
+touch_cancel_maxtime	040000000603ffffffff00	TOUCH action=cancel timeMillis=4294967295 pointers=[]
+touch_high_pointer_id	040000000b010000000101ffffffffff	TOUCH action=move timeMillis=1 pointers=[255:65535,65535]
+keyframe_request	0500000000	KEYFRAME_REQ
+ping	06000000080123456789abcdef	PING nanos=81985529216486895
+pong_max	0700000008ffffffffffffffff	PONG nanos=18446744073709551615

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mac2Tab</string>
+    <string name="status_waiting">Waiting for your Mac\n\nConnect the USB cable and open Mac2Tab on the Mac.</string>
+    <string name="status_starting">Connected. Starting the display…</string>
+    <string name="status_cannot_decode">This tablet cannot show the display at this size.\n\nOn the Mac, open the Mac2Tab menu and choose a different Resolution.</string>
+</resources>

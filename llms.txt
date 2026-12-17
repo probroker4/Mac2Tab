@@ -1,0 +1,24 @@
+# Mac2Tab
+
+> Mac2Tab is a free, open-source (MIT) app pair that turns an Android tablet into a second monitor for a Mac over a USB cable. It creates a real extended display on macOS (not a mirror), streams it to the tablet as hardware-encoded H.264 video through adb port forwarding, and sends the tablet's touches back as clicks, drags and scrolls. It is an alternative to Apple Sidecar, which only supports iPads.
+
+Key facts:
+
+- Host: a Mac on macOS 14 Sonoma or later (menu bar app, Swift).
+- Client: an Android tablet on Android 8.0 or later (Kotlin app, installed automatically by the Mac app).
+- Connection: USB cable only; uses Android USB debugging. No Wi-Fi, account, subscription or root needed.
+- Display: extended desktop via the macOS CGVirtualDisplay API; arrange it in System Settings → Displays. Retina (2x) scaling on dense tablet screens.
+- Input: tap = click, one-finger drag = drag, two-finger drag = scroll, two-finger tap = right click.
+- Not supported: audio, tablet keyboard, stylus pressure.
+- Tested on: Redmi Pad (MediaTek MT8781, Android 16) with an Apple M3 MacBook.
+- Install: build from source with `mac/scripts/bundle.sh`; no prebuilt download yet.
+
+## Docs
+
+- [README](https://github.com/probroker4/Mac2Tab/blob/main/README.md): what it does, setup, usage, FAQ and troubleshooting
+- [Wire protocol](https://github.com/probroker4/Mac2Tab/blob/main/protocol/PROTOCOL.md): message format between the Mac and the tablet
+
+## Source
+
+- [Mac app](https://github.com/probroker4/Mac2Tab/tree/main/mac): virtual display, ScreenCaptureKit capture, VideoToolbox encoder, adb link, touch-to-pointer mapping
+- [Android app](https://github.com/probroker4/Mac2Tab/tree/main/android): socket server, MediaCodec decoder, touch input

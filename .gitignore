@@ -1,0 +1,20 @@
+.DS_Store
+
+# Mac app
+mac/.build/
+mac/build/
+
+# Tablet app
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.kotlin/
+
+# Probe output
+*.h264
+mac/.swiftpm/
+
+# Local working notes
+GATES.md
+.unlazy/
