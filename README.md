@@ -16,6 +16,11 @@
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
 </p>
 
+<p align="center">
+  <a href="docs/mac2tab-promo.mp4"><img src="docs/promo-poster.jpg" alt="Play the Mac2Tab promo video" width="720"></a><br>
+  <a href="docs/mac2tab-promo.mp4"><strong>▶ Watch the 30-second video</strong></a>
+</p>
+
 **Mac2Tab turns an Android tablet into an extra display for a Mac (MacBook Air,
 MacBook Pro, iMac, Mac mini or Mac Studio).** Plug the tablet in with a USB cable
 and macOS sees a new monitor. You can drag windows onto it, arrange it left or
